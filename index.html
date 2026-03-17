@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore India</title>
+<link rel="stylesheet" href="style.css">
+<meta name="referrer" content="no-referrer">
+</head>
+
+<body>
+
+<header>
+<h1>🌏 Explore India</h1>
+<p>Plan your dream travel destinations</p>
+<button id="modeToggle">🌙 Dark Mode</button>
+</header>
+
+<nav class="navbar">
+<a href="index.html">Home</a>
+<a href="more.html">More Places</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header id="home"></header>
+
+<!-- DESTINATIONS -->
+
+
+<section class="destinations">
+
+<div class="card">
+
+<a href="https://en.wikipedia.org/wiki/Taj_Mahal" target="_blank">
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+</a>
+
+<h2>Taj Mahal</h2>
+<p>One of the seven wonders of the world.</p>
+
+<div class="rating">
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+</div>
+
+<button onclick="showForm()">Plan a Visit</button>
+
+</div>
+
+
+<div class="card">
+
+<a href="https://en.wikipedia.org/wiki/Goa" target="_blank">
+<img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86">
+</a>
+
+<h2>Goa</h2>
+<p>India's most famous beach destination.</p>
+
+<div class="rating">
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+</div>
+
+<button onclick="showForm()">Plan a Visit</button>
+
+</div>
+
+
+<div class="card">
+
+<a href="https://en.wikipedia.org/wiki/Kerala" target="_blank">
+<img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944">
+</a>
+
+<h2>Kerala</h2>
+<p>Known for its backwaters and greenery.</p>
+
+<div class="rating">
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+<span onclick="rate(this)">★</span>
+</div>
+
+<button onclick="showForm()">Plan a Visit</button>
+
+</div>
+
+</section>
+
+
+<!-- BOOKING FORM -->
+
+<section id="bookingForm">
+
+<h2>🧳 Plan Your Trip</h2>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<input type="date">
+
+<button onclick="submitForm()">Submit</button>
+
+</section>
+
+
+<!-- CHECKLIST -->
+
+<section class="todo">
+
+<h2>✔ Travel Checklist</h2>
+
+<input id="taskInput" type="text" placeholder="Add travel task">
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+
+<footer>
+    <p>Travel with love❤️ </p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
